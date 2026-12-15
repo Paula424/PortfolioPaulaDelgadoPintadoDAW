@@ -37,3 +37,16 @@ Realiza un mapa visual de las dependencias entre ellos.
 4. Accede a la aplicación y muestra una evidencia (captura).
 
    [Documentación de la tarea](https://github.com/Paula424/TOMCAT-DOCUMENTACI-N/blob/main/Tomcat%3A%20Despliegue%20simple%20de%20una%20aplicaci%C3%B3n%20web.md)
+
+
+### **Tomcat: Integración Tomcat + Servidor web**
+
+1. Instala Apache en tu máquina virtual, si no está ya instalado.
+
+2. Configura un conector AJP o un reverse proxy hacia Tomcat.
+
+3. Verifica que la aplicación web responde a través del servidor web.
+
+4. Documenta los pasos realizados.
+
+   [Docuemntación de la tarea](https://github.com/Paula424/TOMCAT-DOCUMENTACI-N/blob/main/Tomcat:%20Integraci%C3%B3n%20Tomcat%20+%20Servidor%20web.md)
