@@ -24,3 +24,16 @@ Explica la función de cada archivo y qué elementos se pueden configurar.
 Realiza un mapa visual de las dependencias entre ellos.
 
 [Documentación de la Tarea](https://github.com/Paula424/TOMCAT-DOCUMENTACI-N/blob/main/Tomcat%3A%20Identificaci%C3%B3n%20de%20archivos%20de%20configuraci%C3%B3n.md)
+
+
+### **Tomcat: Despliegue simple de una aplicación web**
+
+1. Descarga un archivo WAR de ejemplo (o genera uno simple con un Hello World JSP).
+   
+2. Despliega el WAR en la carpeta webapps.
+   
+3. Observa el despliegue automático y describe los pasos que realiza Tomcat internamente.
+   
+4. Accede a la aplicación y muestra una evidencia (captura).
+
+   [Documentación de la tarea](https://github.com/Paula424/TOMCAT-DOCUMENTACI-N/blob/main/Tomcat%3A%20Despliegue%20simple%20de%20una%20aplicaci%C3%B3n%20web.md)
