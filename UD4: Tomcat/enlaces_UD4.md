@@ -50,3 +50,22 @@ Realiza un mapa visual de las dependencias entre ellos.
 4. Documenta los pasos realizados.
 
    [Docuemntación de la tarea](https://github.com/Paula424/TOMCAT-DOCUMENTACI-N/blob/main/Tomcat:%20Integraci%C3%B3n%20Tomcat%20+%20Servidor%20web.md)
+
+
+### **Tomcat: Configuración de seguridad en Tomcat**
+
+Realiza una prueba de acceso autenticado y documenta el proceso.
+
+Pistas:
+
+* Definir roles y usuarios en tomcat-users.xml.
+  
+* Restringir el acceso al Manager.
+
+* Configurar HTTPS con un keystore y un conector SSL.
+
+* Activar security manager (opcional).
+
+[Documentación de la tarea](https://github.com/Paula424/TOMCAT-DOCUMENTACI-N/blob/main/Tomcat:%20Configuraci%C3%B3n%20de%20seguridad%20en%20Tomcat.md)
+
+
