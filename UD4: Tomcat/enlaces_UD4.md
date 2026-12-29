@@ -69,3 +69,15 @@ Pistas:
 [Documentación de la tarea](https://github.com/Paula424/TOMCAT-DOCUMENTACI-N/blob/main/Tomcat:%20Configuraci%C3%B3n%20de%20seguridad%20en%20Tomcat.md)
 
 
+### **Tomcat: Herramientas de administración — Manager y Host Manager**
+
+1. Accede a las interfaces Manager y Host Manager.
+   
+2. Investiga sus funciones principales: despliegue, recarga, parada, creación de hosts virtuales.
+
+   
+3. Elabora una ficha descriptiva de cada herramienta.
+
+[Documentación de la tarea](https://github.com/Paula424/TOMCAT-DOCUMENTACI-N/blob/main/Tomcat:%20Herramientas%20de%20administraci%C3%B3n%20%E2%80%94%20Manager%20y%20Host%20Manager.md)
+
+
